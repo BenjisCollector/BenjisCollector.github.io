@@ -7,7 +7,7 @@ Live at https://benjiscollector.github.io
 | Suyula | Prototype: a 90-day model of a company's cash that shows which payday is at risk |
 | Khitm | Prototype: staff residencies on a floor plan, with Kuwait's daily fines |
 | Zahma | Prototype: a simulated coffee shop day for testing a roster |
-| Countersign, StopBuying, GoLive | Open source products, each in its own repository |
+| Countersign, StopBuying, GoLive | Products; GoLive is open source, the other two repositories are private |
 
 The three prototypes use made-up companies and have no customers. Nothing typed into the pages is sent anywhere.
 
